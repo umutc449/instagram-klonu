@@ -1,0 +1,172 @@
+import { GRADIENTS } from "../constants";
+
+export const HIKAYELER = [
+  { user: "senin_hikayen", kendi: true, izlendi: false },
+  { user: "elifkaya", izlendi: false },
+  { user: "mert.dmr", izlendi: false },
+  { user: "zeynep_ada", izlendi: false },
+  { user: "kahve.durak", izlendi: true },
+  { user: "burak_yz", izlendi: true },
+  { user: "ayseninmutfagi", izlendi: false },
+  { user: "istanbul.kadraj", izlendi: true },
+  { user: "deniz.trk", izlendi: false },
+];
+
+export const ILK_GONDERILER = [
+  {
+    id: 1,
+    user: "istanbul.kadraj",
+    konum: "Kuzguncuk, İstanbul",
+    art: { bg: "bg-gradient-to-br from-orange-300 via-rose-400 to-purple-500", emoji: "🌇" },
+    begeni: 2841,
+    aciklama: "Gün batımında sahil kenarı. Bu şehrin ışığı başka.",
+    etiketler: ["istanbul", "günbatımı", "sokakfotoğrafçılığı"],
+    zaman: "3 saat önce",
+    begendim: false,
+    kaydettim: false,
+    yorumlar: [
+      { user: "elifkaya", metin: "Renkler efsane olmuş 😍" },
+      { user: "mert.dmr", metin: "Hangi lensle çektin?" },
+    ],
+  },
+  {
+    id: 2,
+    user: "ayseninmutfagi",
+    konum: "Ev",
+    art: { bg: "bg-gradient-to-br from-amber-200 via-orange-300 to-red-400", emoji: "🍲" },
+    begeni: 1207,
+    aciklama: "Pazar günü mercimek çorbası tarifi profilimde. Üzerine bol limon şart.",
+    etiketler: ["yemek", "tarif", "evyapımı"],
+    zaman: "6 saat önce",
+    begendim: true,
+    kaydettim: true,
+    yorumlar: [{ user: "zeynep_ada", metin: "Bugün deniyorum bunu" }],
+  },
+  {
+    id: 3,
+    user: "mert.dmr",
+    konum: "Uludağ",
+    art: { bg: "bg-gradient-to-br from-slate-200 via-sky-300 to-indigo-500", emoji: "🏔️" },
+    begeni: 5630,
+    aciklama: "Sabah 6'da kalkmaya değdi. Zirvede sis yoktu.",
+    etiketler: ["doğa", "kamp", "uludağ"],
+    zaman: "9 saat önce",
+    begendim: false,
+    kaydettim: false,
+    yorumlar: [
+      { user: "burak_yz", metin: "Bir dahakine haber ver 🙌" },
+      { user: "deniz.trk", metin: "Manzara çok temiz" },
+      { user: "kahve.durak", metin: "İnanılmaz" },
+    ],
+  },
+  {
+    id: 4,
+    user: "kahve.durak",
+    konum: "Moda, Kadıköy",
+    art: { bg: "bg-gradient-to-br from-stone-300 via-amber-600 to-stone-800", emoji: "☕" },
+    begeni: 894,
+    aciklama: "Yeni demleme: Etiyopya Yirgacheffe. Hafta boyu menüde.",
+    etiketler: ["kahve", "kadıköy", "filtrekahve"],
+    zaman: "1 gün önce",
+    begendim: false,
+    kaydettim: false,
+    yorumlar: [{ user: "elifkaya", metin: "Yarın uğruyorum" }],
+  },
+];
+
+export const ONERILER = [
+  { user: "seda.ylmz", not: "elifkaya takip ediyor" },
+  { user: "anadoluyolculuk", not: "Senin için" },
+  { user: "kod.gunlugu", not: "mert.dmr takip ediyor" },
+  { user: "pati.dostlari", not: "Senin için" },
+  { user: "vinyl.arsivi", not: "Senin için" },
+];
+
+export const KESFET = Array.from({ length: 15 }, (_, i) => ({
+  id: i,
+  emoji: ["🌊", "🎧", "🐈", "🚲", "🍜", "📚", "🌵", "🎸", "🏛️", "🍰", "🛶", "🌙", "🎨", "⛩️", "🥾"][i],
+  bg: `bg-gradient-to-br ${GRADIENTS[i % GRADIENTS.length]}`,
+  begeni: 200 + ((i * 733) % 4000),
+  yorum: 5 + ((i * 41) % 90),
+}));
+
+export const SOHBETLER = [
+  {
+    id: "elifkaya",
+    user: "elifkaya",
+    ad: "Elif Kaya",
+    cevrimici: true,
+    okunmamis: 2,
+    yanitlar: [
+      "Haha aynen 😄",
+      "Bir saniye, bakıyorum",
+      "Tamam o zaman cumartesi diyelim",
+      "Sana fotoğrafları atacağım akşam",
+    ],
+    mesajlar: [
+      { ben: false, metin: "Selaaam, dün paylaştığın kareyi gördüm", saat: "20:14", gun: "Dün" },
+      { ben: true, metin: "Teşekkürler! Sahilde yakaladım, ışık tam oturdu", saat: "20:16", gun: "Dün" },
+      { ben: false, metin: "Hangi saatteydi? Ben de gitmek istiyorum", saat: "20:17", gun: "Dün" },
+      { ben: true, metin: "Gün batımından 20 dk önce. Erken git, kalabalık oluyor", saat: "20:19", gun: "Dün" },
+      { ben: false, metin: "Cumartesi müsait misin? Beraber çıkalım", saat: "09:41", gun: "Bugün" },
+      { ben: false, metin: "Bir de yeni objektifimi denemek istiyorum 👀", saat: "09:41", gun: "Bugün" },
+    ],
+  },
+  {
+    id: "mert.dmr",
+    user: "mert.dmr",
+    ad: "Mert Demir",
+    cevrimici: false,
+    sonGorulme: "2 sa",
+    okunmamis: 0,
+    yanitlar: ["👍", "Anlaştık", "Ben de öyle düşünmüştüm", "Akşam konuşalım"],
+    mesajlar: [
+      { ben: false, metin: "Uludağ fotoğrafları hazır", saat: "11:02", gun: "Dün" },
+      { ben: true, metin: "Sabırsızlanıyorum, at gelsin", saat: "11:30", gun: "Dün" },
+      { ben: false, tip: "gonderi", metin: "Bir gönderi paylaştı", saat: "11:31", gun: "Dün", emoji: "🏔️" },
+      { ben: true, metin: "Zirve karesi harika olmuş", saat: "11:45", gun: "Dün" },
+      { ben: false, metin: "Bir dahakine kamp da kuralım, iki günlük", saat: "12:03", gun: "Dün" },
+    ],
+  },
+  {
+    id: "kahve.durak",
+    user: "kahve.durak",
+    ad: "Kahve Durak",
+    cevrimici: true,
+    okunmamis: 1,
+    yanitlar: ["Rezervasyonunu aldık ☕", "Hafta içi daha sakin oluyor", "Tabii, bekleriz"],
+    mesajlar: [
+      { ben: true, metin: "Merhaba, cumartesi öğleden sonra yeriniz var mı?", saat: "15:20", gun: "Pazartesi" },
+      { ben: false, metin: "Merhaba! 16:00 sonrası müsaidiz", saat: "15:26", gun: "Pazartesi" },
+      { ben: true, metin: "Süper, 2 kişi için 16:30 yazalım", saat: "15:28", gun: "Pazartesi" },
+      { ben: false, metin: "Yeni Yirgacheffe'yi de tattırırız 🙂", saat: "10:05", gun: "Bugün" },
+    ],
+  },
+  {
+    id: "zeynep_ada",
+    user: "zeynep_ada",
+    ad: "Zeynep Ada",
+    cevrimici: false,
+    sonGorulme: "1 g",
+    okunmamis: 0,
+    yanitlar: ["Denedim, çok iyiydi!", "Tarifi kaydettim", "Yarın yazarım"],
+    mesajlar: [
+      { ben: false, metin: "Mercimek çorbası tarifini nereden aldın?", saat: "18:40", gun: "Salı" },
+      { ben: true, metin: "ayseninmutfagi profilinde var, sabit hikayelerde", saat: "18:52", gun: "Salı" },
+      { ben: false, metin: "Buldum, teşekkürler 🙏", saat: "19:00", gun: "Salı" },
+    ],
+  },
+  {
+    id: "deniz.trk",
+    user: "deniz.trk",
+    ad: "Deniz Türk",
+    cevrimici: false,
+    sonGorulme: "3 g",
+    okunmamis: 0,
+    yanitlar: ["Rota hazır olunca atarım", "Pazar sabahı 07:00 nasıl?", "👌"],
+    mesajlar: [
+      { ben: true, metin: "Koşu rotasını paylaşır mısın?", saat: "08:12", gun: "Cuma" },
+      { ben: false, metin: "Tabii, Caddebostan'dan başlıyorum, 8 km", saat: "08:30", gun: "Cuma" },
+    ],
+  },
+];

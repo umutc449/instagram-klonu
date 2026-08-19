@@ -1,3 +1,30 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@keyframes igPop {
+  0% { transform: scale(0.3); opacity: 0; }
+  25% { transform: scale(1.15); opacity: 1; }
+  60% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.1); opacity: 0; }
+}
+.ig-pop { animation: igPop 0.8s ease-out forwards; }
+
+@keyframes igBlink {
+  0%, 60%, 100% { opacity: 0.25; transform: translateY(0); }
+  30% { opacity: 1; transform: translateY(-3px); }
+}
+.ig-dot { animation: igBlink 1.2s infinite; }
+
+@keyframes igIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.ig-in { animation: igIn 0.18s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ig-pop { animation-duration: 0.01s; }
+}
+
+.ig-scroll::-webkit-scrollbar { display: none; }
+.ig-scroll { scrollbar-width: none; }
